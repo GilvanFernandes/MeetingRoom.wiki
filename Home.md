@@ -1,1 +1,7 @@
-Welcome to the MeetingRoom wiki!
+Objetivos:
+
+
+
+### Projetos Utilizado:
+* <b>Template AdminLTE<b>: https://github.com/almasaeed2010/AdminLTE
+* <b>Framework Codeigniter<b>: https://github.com/bcit-ci/CodeIgniter
