@@ -1,5 +1,10 @@
-Objetivos:
+### Objetivos:
 
+
+### Funcionalidades
+#### Criar Usuário
+#### Criar Sala
+#### Efetuar Reserva
 
 
 ### Projetos Utilizado:
